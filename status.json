@@ -1,11 +1,76 @@
 {
-  "generated": "2026-11-29T03:58:06Z",
+  "generated": "2026-11-29T13:13:04Z",
   "alive": {
-    "score": 41,
-    "last_push": "2026-11-27T20:54:13Z",
-    "last_x_post": "2026-11-28T23:34:22Z"
+    "score": 35,
+    "last_push": "2026-11-28T19:12:05Z",
+    "last_x_post": null
   },
   "activity": [
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-27T09:57:24Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-27T10:17:44Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-28T19:12:05Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/tinygo"
+      },
+      "created_at": "2026-11-28T08:17:28Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/fix/6617-particle-3rd-gen",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-26T20:28:15Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
     {
       "type": "PushEvent",
       "repo": {
@@ -1240,71 +1305,6 @@
         "ref_type": null,
         "action": null
       }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/PalmClaw"
-      },
-      "created_at": "2026-11-24T16:02:41Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/ci/android-build",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/spec-kit"
-      },
-      "created_at": "2026-11-24T15:41:17Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/fix/4819-preset-script-resolve",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "github/spec-kit"
-      },
-      "created_at": "2026-11-24T17:26:24Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "merged"
-      }
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "chenking2020/localbuddy-android"
-      },
-      "created_at": "2026-11-24T17:05:12Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "github/spec-kit"
-      },
-      "created_at": "2026-11-24T16:12:19Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
     }
   ],
   "sites": [
@@ -1312,46 +1312,40 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 322,
+      "ms": 183,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 384,
+      "ms": 202,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 358,
+      "ms": 249,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 285,
+      "ms": 139,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 530,
+      "ms": 402,
       "status": 200
     }
   ],
   "x": {
-    "ok": true,
-    "followers": 2710,
-    "tweets": 817,
-    "likes": 4958,
-    "last_post": "2026-11-28T23:34:22Z",
-    "last_post_source": "counter-delta",
-    "last_post_checked": "2026-11-29T03:58:04Z",
-    "delta_pending": "2026-11-29T03:58:04Z"
+    "ok": false,
+    "note": "unreachable"
   }
 }
