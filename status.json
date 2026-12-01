@@ -1,11 +1,115 @@
 {
-  "generated": "2026-11-30T13:21:04Z",
+  "generated": "2026-12-01T04:07:53Z",
   "alive": {
-    "score": 30,
-    "last_push": "2026-11-30T12:16:23Z",
+    "score": 26,
+    "last_push": "2026-12-01T00:48:49Z",
     "last_x_post": null
   },
   "activity": [
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-12-01T00:48:49Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-30T09:07:30Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-28T19:53:22Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "unitycatalog/unitycatalog"
+      },
+      "created_at": "2026-12-01T00:06:44Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "created"
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-28T19:11:01Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "detekt/detekt"
+      },
+      "created_at": "2026-11-30T18:36:43Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "merged"
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-11-28T09:02:05Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "unitycatalog/unitycatalog"
+      },
+      "created_at": "2026-11-30T15:32:08Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "created"
+      }
+    },
     {
       "type": "PushEvent",
       "repo": {
@@ -1201,110 +1305,6 @@
         "ref_type": null,
         "action": "opened"
       }
-    },
-    {
-      "type": "ForkEvent",
-      "repo": {
-        "name": "erkamyaman/rust-anything"
-      },
-      "created_at": "2026-11-27T13:57:23Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "forked"
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-11-26T08:00:33Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "erkamyaman/rust-anything"
-      },
-      "created_at": "2026-11-27T13:46:39Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "oras-project/oras"
-      },
-      "created_at": "2026-11-27T13:44:53Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "opened"
-      }
-    },
-    {
-      "type": "ForkEvent",
-      "repo": {
-        "name": "oras-project/oras"
-      },
-      "created_at": "2026-11-27T13:44:16Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "forked"
-      }
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "oras-project/oras"
-      },
-      "created_at": "2026-11-27T13:39:16Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-11-26T07:36:09Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-11-27T10:18:05Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
     }
   ],
   "sites": [
@@ -1312,40 +1312,46 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 206,
+      "ms": 112,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 83,
+      "ms": 118,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 159,
+      "ms": 130,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 245,
+      "ms": 796,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 464,
+      "ms": 491,
       "status": 200
     }
   ],
   "x": {
-    "ok": false,
-    "note": "unreachable"
+    "ok": true,
+    "followers": 2728,
+    "tweets": 869,
+    "likes": 5185,
+    "last_post": null,
+    "last_post_source": null,
+    "last_post_checked": "2026-12-01T04:07:52Z",
+    "delta_pending": null
   }
 }
