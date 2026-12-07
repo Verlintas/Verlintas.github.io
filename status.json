@@ -1,11 +1,63 @@
 {
-  "generated": "2026-12-06T23:36:00Z",
+  "generated": "2026-12-07T04:41:13Z",
   "alive": {
-    "score": 41,
+    "score": 44,
     "last_push": "2026-12-06T18:28:26Z",
-    "last_x_post": null
+    "last_x_post": "2026-12-07T04:41:12Z"
   },
   "activity": [
+    {
+      "type": "CreateEvent",
+      "repo": {
+        "name": "Verlintas/animeko"
+      },
+      "created_at": "2026-12-06T18:20:10Z",
+      "payload": {
+        "size": null,
+        "ref": "fix/bangumi-sync-pager-offset",
+        "ref_type": "branch",
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-12-06T16:48:28Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "CreateEvent",
+      "repo": {
+        "name": "Verlintas/deno"
+      },
+      "created_at": "2026-12-06T19:14:38Z",
+      "payload": {
+        "size": null,
+        "ref": "fix/webtransport-datagram-buffer",
+        "ref_type": "branch",
+        "action": null
+      }
+    },
+    {
+      "type": "CreateEvent",
+      "repo": {
+        "name": "Verlintas/deno"
+      },
+      "created_at": "2026-12-06T19:14:10Z",
+      "payload": {
+        "size": null,
+        "ref": "fix/websocket-primordial-buffer",
+        "ref_type": "branch",
+        "action": null
+      }
+    },
     {
       "type": "PushEvent",
       "repo": {
@@ -1214,58 +1266,6 @@
         "ref_type": null,
         "action": null
       }
-    },
-    {
-      "type": "ReleaseEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-02T09:56:00Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "published"
-      }
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "jellyfin/jellyfin"
-      },
-      "created_at": "2026-12-02T06:36:19Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "opened"
-      }
-    },
-    {
-      "type": "ForkEvent",
-      "repo": {
-        "name": "jellyfin/jellyfin"
-      },
-      "created_at": "2026-12-02T06:32:21Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "forked"
-      }
-    },
-    {
-      "type": "PullRequestEvent",
-      "repo": {
-        "name": "chenking2020/localbuddy-android"
-      },
-      "created_at": "2026-11-24T17:05:26Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "closed"
-      }
     }
   ],
   "sites": [
@@ -1273,46 +1273,46 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 192,
+      "ms": 140,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 222,
+      "ms": 198,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 186,
+      "ms": 77,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 136,
+      "ms": 113,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 414,
+      "ms": 278,
       "status": 200
     }
   ],
   "x": {
     "ok": true,
-    "followers": 3114,
-    "tweets": 1005,
-    "likes": 5638,
-    "last_post": null,
-    "last_post_source": null,
-    "last_post_checked": "2026-12-06T23:35:59Z",
-    "delta_pending": "2026-12-06T23:35:59Z"
+    "followers": 3146,
+    "tweets": 1015,
+    "likes": 5681,
+    "last_post": "2026-12-07T04:41:12Z",
+    "last_post_source": "counter-delta",
+    "last_post_checked": "2026-12-07T04:41:12Z",
+    "delta_pending": null
   }
 }
