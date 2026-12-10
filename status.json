@@ -1,11 +1,219 @@
 {
-  "generated": "2026-12-09T15:34:47Z",
+  "generated": "2026-12-10T05:58:27Z",
   "alive": {
-    "score": 21,
-    "last_push": "2026-12-08T00:16:28Z",
+    "score": 24,
+    "last_push": "2026-12-09T12:45:35Z",
     "last_x_post": null
   },
   "activity": [
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/networkx"
+      },
+      "created_at": "2026-12-09T12:45:35Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/fix/double-edge-swap-max-tries",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "CreateEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-09T12:14:23Z",
+      "payload": {
+        "size": null,
+        "ref": "fix/ui-detail-audit",
+        "ref_type": "branch",
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T17:32:53Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/main",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "open-ani/animeko"
+      },
+      "created_at": "2026-12-10T03:49:25Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "merged"
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-12-08T16:15:54Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T16:11:40Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/feat/0.1.6-client-motion",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T16:31:05Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/feat/0.1.6-client-motion",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "CreateEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T15:28:32Z",
+      "payload": {
+        "size": null,
+        "ref": "feat/0.1.6-server",
+        "ref_type": "branch",
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T15:30:56Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/feat/0.1.6-server",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T16:27:49Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/feat/0.1.6-client-motion",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/VerlinPark"
+      },
+      "created_at": "2026-12-08T17:18:44Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/Verlintas/m3-round",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "open-ani/animeko"
+      },
+      "created_at": "2026-12-09T18:35:59Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "created"
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T15:29:16Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/feat/0.1.6-server",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "CreateEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T15:56:25Z",
+      "payload": {
+        "size": null,
+        "ref": "feat/0.1.6-client-motion",
+        "ref_type": "branch",
+        "action": null
+      }
+    },
+    {
+      "type": "IssueCommentEvent",
+      "repo": {
+        "name": "networkx/networkx"
+      },
+      "created_at": "2026-12-09T12:45:44Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "created"
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-08T15:30:35Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/feat/0.1.6-server",
+        "ref_type": null,
+        "action": null
+      }
+    },
     {
       "type": "PushEvent",
       "repo": {
@@ -1071,214 +1279,6 @@
         "ref_type": null,
         "action": null
       }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-04T03:50:06Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-04T03:50:51Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-04T05:48:20Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PullRequestReviewCommentEvent",
-      "repo": {
-        "name": "networkx/networkx"
-      },
-      "created_at": "2026-12-04T03:28:25Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-04T03:49:08Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-12-03T01:48:56Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-02T13:53:41Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "IssueCommentEvent",
-      "repo": {
-        "name": "networkx/networkx"
-      },
-      "created_at": "2026-12-04T03:28:28Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
-    },
-    {
-      "type": "PullRequestReviewEvent",
-      "repo": {
-        "name": "networkx/networkx"
-      },
-      "created_at": "2026-12-04T03:28:26Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "created"
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-12-03T18:04:44Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-12-03T17:54:19Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-12-03T17:17:24Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-03T16:47:27Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-02T12:00:02Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-02T11:57:56Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-02T11:23:45Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
     }
   ],
   "sites": [
@@ -1286,46 +1286,46 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 170,
+      "ms": 123,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 153,
+      "ms": 189,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 604,
+      "ms": 176,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 178,
+      "ms": 60,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 527,
+      "ms": 611,
       "status": 200
     }
   ],
   "x": {
     "ok": true,
-    "followers": 3356,
-    "tweets": 1040,
-    "likes": 5821,
+    "followers": 3363,
+    "tweets": 1042,
+    "likes": 5832,
     "last_post": null,
     "last_post_source": null,
-    "last_post_checked": "2026-12-09T15:34:46Z",
-    "delta_pending": null
+    "last_post_checked": "2026-12-10T05:58:26Z",
+    "delta_pending": "2026-12-10T05:58:26Z"
   }
 }
