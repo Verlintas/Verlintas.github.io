@@ -1,11 +1,102 @@
 {
-  "generated": "2026-12-10T22:26:07Z",
+  "generated": "2026-12-11T11:44:36Z",
   "alive": {
-    "score": 20,
-    "last_push": "2026-12-10T10:23:50Z",
+    "score": 22,
+    "last_push": "2026-12-11T09:44:02Z",
     "last_x_post": null
   },
   "activity": [
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-11T09:44:02Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/sec/hardening-programme",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-11T08:52:01Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/sec/hardening-programme",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-11T05:37:26Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/sec/hardening-programme",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-10T20:20:55Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/sec/hardening-programme",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-10T07:38:28Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/fix/ui-detail-audit",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/AmazeFileManager"
+      },
+      "created_at": "2026-12-09T12:47:05Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/fix/drawer-state-saved",
+        "ref_type": null,
+        "action": null
+      }
+    },
+    {
+      "type": "PushEvent",
+      "repo": {
+        "name": "Verlintas/Syna"
+      },
+      "created_at": "2026-12-10T20:14:10Z",
+      "payload": {
+        "size": null,
+        "ref": "refs/heads/sec/hardening-programme",
+        "ref_type": null,
+        "action": null
+      }
+    },
     {
       "type": "PushEvent",
       "repo": {
@@ -1188,97 +1279,6 @@
         "ref_type": null,
         "action": null
       }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-04T17:37:40Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-03T16:47:29Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/main",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "WatchEvent",
-      "repo": {
-        "name": "LostAttractor/kaguya"
-      },
-      "created_at": "2026-12-05T14:26:18Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "started"
-      }
-    },
-    {
-      "type": "WatchEvent",
-      "repo": {
-        "name": "cloudflare/kumo"
-      },
-      "created_at": "2026-12-05T14:25:47Z",
-      "payload": {
-        "size": null,
-        "ref": null,
-        "ref_type": null,
-        "action": "started"
-      }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/VerlinPark"
-      },
-      "created_at": "2026-12-04T08:50:08Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/Verlintas/m3-round",
-        "ref_type": null,
-        "action": null
-      }
-    },
-    {
-      "type": "CreateEvent",
-      "repo": {
-        "name": "Verlintas/jellyfin"
-      },
-      "created_at": "2026-12-03T15:15:15Z",
-      "payload": {
-        "size": null,
-        "ref": "fix/nfo-people-before-save",
-        "ref_type": "branch",
-        "action": null
-      }
-    },
-    {
-      "type": "CreateEvent",
-      "repo": {
-        "name": "Verlintas/networkx"
-      },
-      "created_at": "2026-12-03T15:05:30Z",
-      "payload": {
-        "size": null,
-        "ref": "fix/double-edge-swap-max-tries",
-        "ref_type": "branch",
-        "action": null
-      }
     }
   ],
   "sites": [
@@ -1286,40 +1286,46 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 188,
+      "ms": 218,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 240,
+      "ms": 120,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 143,
+      "ms": 131,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 123,
+      "ms": 149,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 364,
+      "ms": 458,
       "status": 200
     }
   ],
   "x": {
-    "ok": false,
-    "note": "unreachable"
+    "ok": true,
+    "followers": 3362,
+    "tweets": 1063,
+    "likes": 5947,
+    "last_post": null,
+    "last_post_source": null,
+    "last_post_checked": "2026-12-11T11:44:35Z",
+    "delta_pending": null
   }
 }
