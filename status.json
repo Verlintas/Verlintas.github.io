@@ -1,11 +1,24 @@
 {
-  "generated": "2026-12-17T16:51:27Z",
+  "generated": "2026-12-17T21:04:57Z",
   "alive": {
-    "score": 25,
+    "score": 24,
     "last_push": "2026-12-17T06:58:11Z",
     "last_x_post": null
   },
   "activity": [
+    {
+      "type": "PullRequestEvent",
+      "repo": {
+        "name": "jellyfin/jellyfin"
+      },
+      "created_at": "2026-12-17T19:15:10Z",
+      "payload": {
+        "size": null,
+        "ref": null,
+        "ref_type": null,
+        "action": "merged"
+      }
+    },
     {
       "type": "PushEvent",
       "repo": {
@@ -1292,19 +1305,6 @@
         "ref_type": null,
         "action": "created"
       }
-    },
-    {
-      "type": "PushEvent",
-      "repo": {
-        "name": "Verlintas/Syna"
-      },
-      "created_at": "2026-12-11T13:54:52Z",
-      "payload": {
-        "size": null,
-        "ref": "refs/heads/sec/hardening-programme",
-        "ref_type": null,
-        "action": null
-      }
     }
   ],
   "sites": [
@@ -1312,40 +1312,46 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 300,
+      "ms": 256,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 143,
+      "ms": 324,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 464,
+      "ms": 177,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 105,
+      "ms": 166,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 491,
+      "ms": 501,
       "status": 200
     }
   ],
   "x": {
-    "ok": false,
-    "note": "unreachable"
+    "ok": true,
+    "followers": 3467,
+    "tweets": 1166,
+    "likes": 6558,
+    "last_post": null,
+    "last_post_source": null,
+    "last_post_checked": "2026-12-17T21:04:56Z",
+    "delta_pending": null
   }
 }
