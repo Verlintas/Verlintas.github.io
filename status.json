@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T01:13:02Z",
+  "generated": "2026-12-23T15:07:17Z",
   "alive": {
-    "score": 6,
+    "score": 5,
     "last_push": "2026-12-19T18:07:55Z",
     "last_x_post": null
   },
@@ -1312,35 +1312,35 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 102,
+      "ms": 166,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 71,
+      "ms": 351,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 530,
+      "ms": 195,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 161,
+      "ms": 137,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 404,
+      "ms": 511,
       "status": 200
     }
   ],
