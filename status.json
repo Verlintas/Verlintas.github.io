@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:51:59Z",
+  "generated": "2027-01-01T17:15:33Z",
   "alive": {
     "score": 2,
     "last_push": "2026-12-27T16:19:05Z",
@@ -1312,40 +1312,46 @@
       "name": "verlintas.dev",
       "url": "https://verlintas.dev",
       "up": true,
-      "ms": 310,
+      "ms": 282,
       "status": 200
     },
     {
       "name": "OpenVisum",
       "url": "https://verlintas.dev/OpenVisum/",
       "up": true,
-      "ms": 304,
+      "ms": 165,
       "status": 200
     },
     {
       "name": "NovaBAIC",
       "url": "https://verlintas.dev/NovaBAIC/",
       "up": true,
-      "ms": 173,
+      "ms": 181,
       "status": 200
     },
     {
       "name": "NUSV",
       "url": "https://nusv.github.io",
       "up": true,
-      "ms": 129,
+      "ms": 156,
       "status": 200
     },
     {
       "name": "NOIR · GitHub",
       "url": "https://github.com/Verlintas/NOIR",
       "up": true,
-      "ms": 414,
+      "ms": 396,
       "status": 200
     }
   ],
   "x": {
-    "ok": false,
-    "note": "unreachable"
+    "ok": true,
+    "followers": 3500,
+    "tweets": 1257,
+    "likes": 6924,
+    "last_post": null,
+    "last_post_source": null,
+    "last_post_checked": "2027-01-01T17:15:32Z",
+    "delta_pending": null
   }
 }
